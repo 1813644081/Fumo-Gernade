@@ -1,0 +1,209 @@
+{
+  "Version": 1,
+  "Guid": "d4f46502-085b-536c-b5d4-9f8ac6c68835",
+  "Name": "东方 Fumo 投掷物",
+  "Description": "不要乱扔fumo",
+  "IconPath": "icon.png",
+  "Options": [
+    {
+      "Name": "K-2 飞刀 · 十六夜咲夜",
+      "Description": "将 K-2 飞刀 替换为十六夜咲夜 Fumo。",
+      "Image": "icon.png",
+      "Include": [
+        "F01_K2"
+      ]
+    },
+    {
+      "Name": "G-48 千兆级榴弹 · 灵乌路空",
+      "Description": "将 G-48 千兆级榴弹 替换为灵乌路空 Fumo。",
+      "Image": "Previews/F02_G48.png",
+      "Include": [
+        "F02_G48"
+      ]
+    },
+    {
+      "Name": "G-16 冲击弹 · 琪露诺",
+      "Description": "将 G-16 冲击弹 替换为琪露诺 Fumo。G-89 烟幕可单独勾选。",
+      "Image": "Previews/F03_G16.png",
+      "Include": [
+        "F03_G16"
+      ]
+    },
+    {
+      "Name": "G/40-K 热熔地雷 · 雾雨魔理沙",
+      "Description": "将 G/40-K 热熔地雷 替换为雾雨魔理沙 Fumo。",
+      "Image": "Previews/F04_G40K.png",
+      "Include": [
+        "F04_G40K"
+      ]
+    },
+    {
+      "Name": "G-60 反坦克追踪者 · 博丽灵梦",
+      "Description": "将 G-60 反坦克追踪者 替换为博丽灵梦 Fumo。",
+      "Image": "Previews/F05_G60.png",
+      "Include": [
+        "F05_G60"
+      ]
+    },
+    {
+      "Name": "G-6 破片弹 · 魂魄妖梦",
+      "Description": "将 G-6 破片弹 替换为魂魄妖梦 Fumo。",
+      "Image": "Previews/F06_G6.png",
+      "Include": [
+        "F06_G6"
+      ]
+    },
+    {
+      "Name": "G-7 菠萝 · 橙",
+      "Description": "将 G-7 菠萝 替换为橙 Fumo。",
+      "Image": "Previews/F07_G7.png",
+      "Include": [
+        "F07_G7"
+      ]
+    },
+    {
+      "Name": "G-10 燃烧弹 · 蕾米莉亚",
+      "Description": "将 G-10 燃烧弹 替换为蕾米莉亚 Fumo。",
+      "Image": "Previews/F08_G10.png",
+      "Include": [
+        "F08_G10"
+      ]
+    },
+    {
+      "Name": "G-12 高爆弹 · 比那名居天子",
+      "Description": "将 G-12 高爆弹 替换为比那名居天子 Fumo。",
+      "Image": "Previews/F09_G12.png",
+      "Include": [
+        "F09_G12"
+      ]
+    },
+    {
+      "Name": "TED-63 炸药 · 蓬莱山辉夜",
+      "Description": "将 TED-63 炸药 替换为蓬莱山辉夜 Fumo。",
+      "Image": "Previews/F10_TED63.png",
+      "Include": [
+        "F10_TED63"
+      ]
+    },
+    {
+      "Name": "G-3 烟雾弹 · 西行寺幽幽子",
+      "Description": "将 G-3 烟雾弹 替换为西行寺幽幽子 Fumo。",
+      "Image": "Previews/F11_G3.png",
+      "Include": [
+        "F11_G3"
+      ]
+    },
+    {
+      "Name": "G-4 毒气榴弹 · 八意永琳",
+      "Description": "将 G-4 毒气榴弹 替换为八意永琳 Fumo。",
+      "Image": "Previews/F12_G4.png",
+      "Include": [
+        "F12_G4"
+      ]
+    },
+    {
+      "Name": "G-8 焚身 · 小恶魔",
+      "Description": "将 G-8 焚身 替换为小恶魔 Fumo。",
+      "Image": "Previews/F13_G8.png",
+      "Include": [
+        "F13_G8"
+      ]
+    },
+    {
+      "Name": "G-11 铁蒺藜 · 秦心",
+      "Description": "将 G-11 铁蒺藜 替换为秦心 Fumo。本体和散开的两种小秦心一起切换。",
+      "Image": "Previews/F14_G11.png",
+      "Include": [
+        "F14_G11"
+      ]
+    },
+    {
+      "Name": "G-13 燃烧冲击弹 · 芙兰朵露",
+      "Description": "将 G-13 燃烧冲击弹 替换为芙兰朵露 Fumo。",
+      "Image": "Previews/F15_G13.png",
+      "Include": [
+        "F15_G13"
+      ]
+    },
+    {
+      "Name": "G-23 眩晕弹 · 铃仙·优昙华院·因幡",
+      "Description": "将 G-23 眩晕弹 替换为铃仙·优昙华院·因幡 Fumo。",
+      "Image": "Previews/F16_G23.png",
+      "Include": [
+        "F16_G23"
+      ]
+    },
+    {
+      "Name": "G-31 电弧 · 帕秋莉·诺蕾姬",
+      "Description": "将 G-31 电弧 替换为帕秋莉·诺蕾姬 Fumo。",
+      "Image": "Previews/F17_G31.png",
+      "Include": [
+        "F17_G31"
+      ]
+    },
+    {
+      "Name": "G-50 寻踪者 · 古明地觉",
+      "Description": "将 G-50 寻踪者 替换为古明地觉 Fumo。",
+      "Image": "Previews/F18_G50.png",
+      "Include": [
+        "F18_G50"
+      ]
+    },
+    {
+      "Name": "G-89 烟幕 · 哆来咪·苏伊特",
+      "Description": "将 G-89 烟幕 替换为哆来咪·苏伊特 Fumo。G-16 冲击弹可单独勾选。",
+      "Image": "Previews/F19_G89.png",
+      "Include": [
+        "F19_G89"
+      ]
+    },
+    {
+      "Name": "G-109 海胆 · 八云蓝",
+      "Description": "将 G-109 海胆 替换为八云蓝 Fumo。",
+      "Image": "Previews/F20_G109.png",
+      "Include": [
+        "F20_G109"
+      ]
+    },
+    {
+      "Name": "G-123 铝热弹 · 小野冢小町",
+      "Description": "将 G-123 铝热弹 替换为小野冢小町 Fumo。",
+      "Image": "Previews/F21_G123.png",
+      "Include": [
+        "F21_G123"
+      ]
+    },
+    {
+      "Name": "G-142 烟花术 · 古明地恋",
+      "Description": "将 G-142 烟花术 替换为古明地恋 Fumo。",
+      "Image": "Previews/F22_G142.png",
+      "Include": [
+        "F22_G142"
+      ]
+    },
+    {
+      "Name": "G/SH-39 盾雷 · 圣白莲",
+      "Description": "将 G/SH-39 盾雷 替换为圣白莲 Fumo。",
+      "Image": "Previews/F23_GSH39.png",
+      "Include": [
+        "F23_GSH39"
+      ]
+    },
+    {
+      "Name": "TM-1 诱饵地雷 · 八云紫",
+      "Description": "将 TM-1 诱饵地雷 替换为八云紫 Fumo。",
+      "Image": "Previews/F24_TM1.png",
+      "Include": [
+        "F24_TM1"
+      ]
+    },
+    {
+      "Name": "BE-3 蜂巢 · 爱丽丝",
+      "Description": "将 BE-3 蜂巢 替换为爱丽丝 Fumo。",
+      "Image": "Previews/F25_BE3.png",
+      "Include": [
+        "F25_BE3"
+      ]
+    }
+  ]
+}

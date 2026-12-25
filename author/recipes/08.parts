@@ -1,0 +1,882 @@
+[
+ {
+  "index": 0,
+  "name": "脸  ·  填充体",
+  "nf": 66048,
+  "kind": "MESH",
+  "visible": 85423,
+  "reduced": 85839,
+  "match": 85177,
+  "retained": 1.00487
+ },
+ {
+  "index": 1,
+  "name": "眼睛  ·  底绣  ·  R",
+  "nf": 6720,
+  "kind": "MESH",
+  "visible": 785,
+  "reduced": 6407,
+  "match": 783,
+  "retained": 8.16178
+ },
+ {
+  "index": 2,
+  "name": "眼睛  ·  轮廓  ·  R",
+  "nf": 1468,
+  "kind": "CURVE",
+  "visible": 1971,
+  "reduced": 2024,
+  "match": 1963,
+  "retained": 1.02689
+ },
+ {
+  "index": 3,
+  "name": "眼睛  ·  竖向绣线  ·  R",
+  "nf": 10716,
+  "kind": "CURVE",
+  "visible": 8249,
+  "reduced": 2568,
+  "match": 2568,
+  "retained": 0.31131
+ },
+ {
+  "index": 4,
+  "name": "眼睛  ·  上眼线  ·  R",
+  "nf": 460,
+  "kind": "CURVE",
+  "visible": 1040,
+  "reduced": 1040,
+  "match": 1031,
+  "retained": 1.0
+ },
+ {
+  "index": 5,
+  "name": "外眼角  ·  睫线  ·  R",
+  "nf": 332,
+  "kind": "CURVE",
+  "visible": 123,
+  "reduced": 123,
+  "match": 122,
+  "retained": 1.0
+ },
+ {
+  "index": 6,
+  "name": "眉  ·  细绣  ·  R",
+  "nf": 684,
+  "kind": "CURVE",
+  "visible": 72,
+  "reduced": 70,
+  "match": 64,
+  "retained": 0.97222
+ },
+ {
+  "index": 7,
+  "name": "眼睛  ·  高光  ·  R",
+  "nf": 796,
+  "kind": "MESH",
+  "visible": 457,
+  "reduced": 458,
+  "match": 446,
+  "retained": 1.00219
+ },
+ {
+  "index": 8,
+  "name": "高光  ·  黑边  ·  R",
+  "nf": 720,
+  "kind": "CURVE",
+  "visible": 551,
+  "reduced": 556,
+  "match": 542,
+  "retained": 1.00907
+ },
+ {
+  "index": 9,
+  "name": "平眉  ·  R",
+  "nf": 524,
+  "kind": "CURVE",
+  "visible": 278,
+  "reduced": 277,
+  "match": 277,
+  "retained": 0.9964
+ },
+ {
+  "index": 10,
+  "name": "眼睛  ·  底绣  ·  L",
+  "nf": 6720,
+  "kind": "MESH",
+  "visible": 1112,
+  "reduced": 5951,
+  "match": 1108,
+  "retained": 5.35162
+ },
+ {
+  "index": 11,
+  "name": "眼睛  ·  轮廓  ·  L",
+  "nf": 1468,
+  "kind": "CURVE",
+  "visible": 1941,
+  "reduced": 1961,
+  "match": 1927,
+  "retained": 1.0103
+ },
+ {
+  "index": 12,
+  "name": "眼睛  ·  竖向绣线  ·  L",
+  "nf": 10716,
+  "kind": "CURVE",
+  "visible": 7335,
+  "reduced": 2478,
+  "match": 2477,
+  "retained": 0.33783
+ },
+ {
+  "index": 13,
+  "name": "眼睛  ·  上眼线  ·  L",
+  "nf": 460,
+  "kind": "CURVE",
+  "visible": 1005,
+  "reduced": 1002,
+  "match": 999,
+  "retained": 0.99701
+ },
+ {
+  "index": 14,
+  "name": "外眼角  ·  睫线  ·  L",
+  "nf": 332,
+  "kind": "CURVE",
+  "visible": 139,
+  "reduced": 140,
+  "match": 138,
+  "retained": 1.00719
+ },
+ {
+  "index": 15,
+  "name": "眉  ·  细绣  ·  L",
+  "nf": 684,
+  "kind": "CURVE",
+  "visible": 97,
+  "reduced": 80,
+  "match": 79,
+  "retained": 0.82474
+ },
+ {
+  "index": 16,
+  "name": "眼睛  ·  高光  ·  L",
+  "nf": 796,
+  "kind": "MESH",
+  "visible": 378,
+  "reduced": 380,
+  "match": 373,
+  "retained": 1.00529
+ },
+ {
+  "index": 17,
+  "name": "高光  ·  黑边  ·  L",
+  "nf": 720,
+  "kind": "CURVE",
+  "visible": 467,
+  "reduced": 471,
+  "match": 459,
+  "retained": 1.00857
+ },
+ {
+  "index": 18,
+  "name": "平眉  ·  L",
+  "nf": 524,
+  "kind": "CURVE",
+  "visible": 297,
+  "reduced": 296,
+  "match": 296,
+  "retained": 0.99663
+ },
+ {
+  "index": 19,
+  "name": "嘴  ·  刺绣",
+  "nf": 572,
+  "kind": "CURVE",
+  "visible": 179,
+  "reduced": 177,
+  "match": 176,
+  "retained": 0.98883
+ },
+ {
+  "index": 20,
+  "name": "尖耳  ·  桃皮绒  ·  R",
+  "nf": 7008,
+  "kind": "MESH",
+  "visible": 5140,
+  "reduced": 5039,
+  "match": 4985,
+  "retained": 0.98035
+ },
+ {
+  "index": 21,
+  "name": "尖耳  ·  浅粉内层  ·  R",
+  "nf": 4128,
+  "kind": "MESH",
+  "visible": 726,
+  "reduced": 695,
+  "match": 684,
+  "retained": 0.9573
+ },
+ {
+  "index": 22,
+  "name": "尖耳  ·  桃皮绒  ·  L",
+  "nf": 7008,
+  "kind": "MESH",
+  "visible": 6467,
+  "reduced": 6375,
+  "match": 6317,
+  "retained": 0.98577
+ },
+ {
+  "index": 23,
+  "name": "尖耳  ·  浅粉内层  ·  L",
+  "nf": 4128,
+  "kind": "MESH",
+  "visible": 934,
+  "reduced": 915,
+  "match": 900,
+  "retained": 0.97966
+ },
+ {
+  "index": 24,
+  "name": "绯发  ·  刘海与内发帽",
+  "nf": 293612,
+  "kind": "MESH",
+  "visible": 468515,
+  "reduced": 465713,
+  "match": 462441,
+  "retained": 0.99402
+ },
+ {
+  "index": 25,
+  "name": "脸侧  ·  绯红拼片  ·  R",
+  "nf": 24384,
+  "kind": "MESH",
+  "visible": 37591,
+  "reduced": 38216,
+  "match": 37519,
+  "retained": 1.01663
+ },
+ {
+  "index": 26,
+  "name": "脸侧  ·  暗红压线  ·  R",
+  "nf": 1580,
+  "kind": "CURVE",
+  "visible": 1914,
+  "reduced": 1926,
+  "match": 1914,
+  "retained": 1.00627
+ },
+ {
+  "index": 27,
+  "name": "脸侧  ·  绯红拼片  ·  L",
+  "nf": 24384,
+  "kind": "MESH",
+  "visible": 45592,
+  "reduced": 46275,
+  "match": 45438,
+  "retained": 1.01498
+ },
+ {
+  "index": 28,
+  "name": "脸侧  ·  暗红压线  ·  L",
+  "nf": 1580,
+  "kind": "CURVE",
+  "visible": 2382,
+  "reduced": 2429,
+  "match": 2382,
+  "retained": 1.01973
+ },
+ {
+  "index": 29,
+  "name": "头翼  ·  黑绒毡  ·  R",
+  "nf": 23024,
+  "kind": "MESH",
+  "visible": 43243,
+  "reduced": 42800,
+  "match": 42696,
+  "retained": 0.98976
+ },
+ {
+  "index": 30,
+  "name": "头翼  ·  黑绒毡  ·  L",
+  "nf": 23024,
+  "kind": "MESH",
+  "visible": 42708,
+  "reduced": 42292,
+  "match": 42185,
+  "retained": 0.99026
+ },
+ {
+  "index": 31,
+  "name": "红发  ·  错落长发尾",
+  "nf": 175984,
+  "kind": "MESH",
+  "visible": 524412,
+  "reduced": 523020,
+  "match": 518654,
+  "retained": 0.99735
+ },
+ {
+  "index": 32,
+  "name": "红发  ·  双尖长鬓  ·  R",
+  "nf": 31984,
+  "kind": "MESH",
+  "visible": 41981,
+  "reduced": 41856,
+  "match": 41731,
+  "retained": 0.99702
+ },
+ {
+  "index": 33,
+  "name": "红发  ·  耳后外卷  ·  R",
+  "nf": 15024,
+  "kind": "MESH",
+  "visible": 15308,
+  "reduced": 15169,
+  "match": 14812,
+  "retained": 0.99092
+ },
+ {
+  "index": 34,
+  "name": "红发  ·  双尖长鬓  ·  L",
+  "nf": 31984,
+  "kind": "MESH",
+  "visible": 39300,
+  "reduced": 39186,
+  "match": 39025,
+  "retained": 0.9971
+ },
+ {
+  "index": 35,
+  "name": "红发  ·  耳后外卷  ·  L",
+  "nf": 15024,
+  "kind": "MESH",
+  "visible": 24168,
+  "reduced": 24041,
+  "match": 23547,
+  "retained": 0.99475
+ },
+ {
+  "index": 36,
+  "name": "深色连裤袜  ·  填充芯",
+  "nf": 9856,
+  "kind": "MESH",
+  "visible": 15932,
+  "reduced": 16768,
+  "match": 15617,
+  "retained": 1.05247
+ },
+ {
+  "index": 37,
+  "name": "黑袜  ·  腿部  ·  R",
+  "nf": 9856,
+  "kind": "MESH",
+  "visible": 8227,
+  "reduced": 8681,
+  "match": 8145,
+  "retained": 1.05518
+ },
+ {
+  "index": 38,
+  "name": "黑鞋  ·  浅口  ·  R",
+  "nf": 6272,
+  "kind": "MESH",
+  "visible": 46,
+  "reduced": 31,
+  "match": 13,
+  "retained": 0.67391
+ },
+ {
+  "index": 39,
+  "name": "布鞋  ·  R",
+  "nf": 17024,
+  "kind": "MESH",
+  "visible": 28178,
+  "reduced": 28421,
+  "match": 27839,
+  "retained": 1.00862
+ },
+ {
+  "index": 40,
+  "name": "鞋口缝边  ·  R",
+  "nf": 896,
+  "kind": "CURVE",
+  "visible": 512,
+  "reduced": 524,
+  "match": 467,
+  "retained": 1.02344
+ },
+ {
+  "index": 41,
+  "name": "鞋底缝边  ·  R",
+  "nf": 896,
+  "kind": "CURVE",
+  "visible": 1401,
+  "reduced": 950,
+  "match": 854,
+  "retained": 0.67809
+ },
+ {
+  "index": 42,
+  "name": "黑袜  ·  腿部  ·  L",
+  "nf": 9856,
+  "kind": "MESH",
+  "visible": 9114,
+  "reduced": 9612,
+  "match": 9009,
+  "retained": 1.05464
+ },
+ {
+  "index": 43,
+  "name": "黑鞋  ·  浅口  ·  L",
+  "nf": 6272,
+  "kind": "MESH",
+  "visible": 53,
+  "reduced": 71,
+  "match": 30,
+  "retained": 1.33962
+ },
+ {
+  "index": 44,
+  "name": "布鞋  ·  L",
+  "nf": 17024,
+  "kind": "MESH",
+  "visible": 30000,
+  "reduced": 30312,
+  "match": 29608,
+  "retained": 1.0104
+ },
+ {
+  "index": 45,
+  "name": "鞋口缝边  ·  L",
+  "nf": 896,
+  "kind": "CURVE",
+  "visible": 513,
+  "reduced": 595,
+  "match": 490,
+  "retained": 1.15984
+ },
+ {
+  "index": 46,
+  "name": "鞋底缝边  ·  L",
+  "nf": 896,
+  "kind": "CURVE",
+  "visible": 1453,
+  "reduced": 1056,
+  "match": 940,
+  "retained": 0.72677
+ },
+ {
+  "index": 47,
+  "name": "黑鞋  ·  鞋帮  ·  R",
+  "nf": 8648,
+  "kind": "MESH",
+  "visible": 7938,
+  "reduced": 7970,
+  "match": 7722,
+  "retained": 1.00403
+ },
+ {
+  "index": 48,
+  "name": "黑鞋  ·  鞋帮  ·  L",
+  "nf": 8648,
+  "kind": "MESH",
+  "visible": 9505,
+  "reduced": 9389,
+  "match": 9156,
+  "retained": 0.9878
+ },
+ {
+  "index": 49,
+  "name": "上衣  ·  填充体",
+  "nf": 16320,
+  "kind": "MESH",
+  "visible": 293,
+  "reduced": 603,
+  "match": 276,
+  "retained": 2.05802
+ },
+ {
+  "index": 50,
+  "name": "短马甲  ·  V 形前摆",
+  "nf": 42976,
+  "kind": "MESH",
+  "visible": 16130,
+  "reduced": 16048,
+  "match": 15610,
+  "retained": 0.99492
+ },
+ {
+  "index": 51,
+  "name": "马甲  ·  下摆暗线",
+  "nf": 5664,
+  "kind": "CURVE",
+  "visible": 1336,
+  "reduced": 1072,
+  "match": 1034,
+  "retained": 0.8024
+ },
+ {
+  "index": 52,
+  "name": "白衬衫  ·  三角门襟",
+  "nf": 16880,
+  "kind": "MESH",
+  "visible": 1821,
+  "reduced": 1905,
+  "match": 1809,
+  "retained": 1.04613
+ },
+ {
+  "index": 53,
+  "name": "马甲  ·  斜襟  ·  R",
+  "nf": 9504,
+  "kind": "MESH",
+  "visible": 5410,
+  "reduced": 5387,
+  "match": 5338,
+  "retained": 0.99575
+ },
+ {
+  "index": 54,
+  "name": "白衬衫  ·  翻领尖  ·  R",
+  "nf": 9392,
+  "kind": "MESH",
+  "visible": 3770,
+  "reduced": 3755,
+  "match": 3732,
+  "retained": 0.99602
+ },
+ {
+  "index": 55,
+  "name": "衬衫  ·  红带  ·  R",
+  "nf": 588,
+  "kind": "CURVE",
+  "visible": 0,
+  "reduced": 0,
+  "match": 0,
+  "retained": 0.0
+ },
+ {
+  "index": 56,
+  "name": "马甲  ·  斜襟  ·  L",
+  "nf": 9504,
+  "kind": "MESH",
+  "visible": 8126,
+  "reduced": 8151,
+  "match": 8005,
+  "retained": 1.00308
+ },
+ {
+  "index": 57,
+  "name": "白衬衫  ·  翻领尖  ·  L",
+  "nf": 9392,
+  "kind": "MESH",
+  "visible": 4237,
+  "reduced": 4216,
+  "match": 4187,
+  "retained": 0.99504
+ },
+ {
+  "index": 58,
+  "name": "衬衫  ·  红带  ·  L",
+  "nf": 588,
+  "kind": "CURVE",
+  "visible": 10,
+  "reduced": 9,
+  "match": 9,
+  "retained": 0.9
+ },
+ {
+  "index": 59,
+  "name": "红领带  ·  下垂",
+  "nf": 13712,
+  "kind": "MESH",
+  "visible": 2007,
+  "reduced": 1999,
+  "match": 1972,
+  "retained": 0.99601
+ },
+ {
+  "index": 60,
+  "name": "红领带  ·  窄结",
+  "nf": 7224,
+  "kind": "MESH",
+  "visible": 1487,
+  "reduced": 1427,
+  "match": 1427,
+  "retained": 0.95965
+ },
+ {
+  "index": 61,
+  "name": "马甲  ·  纽扣底座",
+  "nf": 2400,
+  "kind": "MESH",
+  "visible": 24,
+  "reduced": 26,
+  "match": 23,
+  "retained": 1.08333
+ },
+ {
+  "index": 62,
+  "name": "前襟  ·  珍珠扣",
+  "nf": 4224,
+  "kind": "MESH",
+  "visible": 467,
+  "reduced": 441,
+  "match": 441,
+  "retained": 0.94433
+ },
+ {
+  "index": 63,
+  "name": "珍珠扣  ·  穿线孔  ·  R",
+  "nf": 1368,
+  "kind": "MESH",
+  "visible": 6,
+  "reduced": 6,
+  "match": 6,
+  "retained": 1.0
+ },
+ {
+  "index": 64,
+  "name": "珍珠扣  ·  穿线孔  ·  L",
+  "nf": 1368,
+  "kind": "MESH",
+  "visible": 6,
+  "reduced": 6,
+  "match": 6,
+  "retained": 1.0
+ },
+ {
+  "index": 65,
+  "name": "手掌与手臂  ·  R",
+  "nf": 15808,
+  "kind": "MESH",
+  "visible": 8549,
+  "reduced": 8465,
+  "match": 8411,
+  "retained": 0.99017
+ },
+ {
+  "index": 66,
+  "name": "雪白衬衫  ·  蓬袖  ·  R",
+  "nf": 34720,
+  "kind": "MESH",
+  "visible": 32055,
+  "reduced": 32006,
+  "match": 31749,
+  "retained": 0.99847
+ },
+ {
+  "index": 67,
+  "name": "袖子  ·  袖口卷边  ·  R",
+  "nf": 12272,
+  "kind": "MESH",
+  "visible": 5892,
+  "reduced": 5856,
+  "match": 5603,
+  "retained": 0.99389
+ },
+ {
+  "index": 68,
+  "name": "袖子  ·  缎边  ·  R",
+  "nf": 1696,
+  "kind": "CURVE",
+  "visible": 787,
+  "reduced": 587,
+  "match": 538,
+  "retained": 0.74587
+ },
+ {
+  "index": 69,
+  "name": "袖子  ·  拼缝  ·  R",
+  "nf": 972,
+  "kind": "CURVE",
+  "visible": 199,
+  "reduced": 195,
+  "match": 171,
+  "retained": 0.9799
+ },
+ {
+  "index": 70,
+  "name": "手掌与手臂  ·  L",
+  "nf": 15808,
+  "kind": "MESH",
+  "visible": 10214,
+  "reduced": 10117,
+  "match": 10062,
+  "retained": 0.9905
+ },
+ {
+  "index": 71,
+  "name": "雪白衬衫  ·  蓬袖  ·  L",
+  "nf": 34720,
+  "kind": "MESH",
+  "visible": 32465,
+  "reduced": 32502,
+  "match": 32119,
+  "retained": 1.00114
+ },
+ {
+  "index": 72,
+  "name": "袖子  ·  袖口卷边  ·  L",
+  "nf": 12272,
+  "kind": "MESH",
+  "visible": 7227,
+  "reduced": 7243,
+  "match": 6898,
+  "retained": 1.00221
+ },
+ {
+  "index": 73,
+  "name": "袖子  ·  缎边  ·  L",
+  "nf": 1696,
+  "kind": "CURVE",
+  "visible": 917,
+  "reduced": 644,
+  "match": 587,
+  "retained": 0.70229
+ },
+ {
+  "index": 74,
+  "name": "袖子  ·  拼缝  ·  L",
+  "nf": 972,
+  "kind": "CURVE",
+  "visible": 73,
+  "reduced": 72,
+  "match": 55,
+  "retained": 0.9863
+ },
+ {
+  "index": 75,
+  "name": "裙摆  ·  立体褶裥",
+  "nf": 140544,
+  "kind": "MESH",
+  "visible": 142904,
+  "reduced": 147063,
+  "match": 142541,
+  "retained": 1.0291
+ },
+ {
+  "index": 76,
+  "name": "裙摆  ·  卷边",
+  "nf": 6336,
+  "kind": "CURVE",
+  "visible": 8252,
+  "reduced": 5211,
+  "match": 5160,
+  "retained": 0.63148
+ },
+ {
+  "index": 77,
+  "name": "裙摆  ·  后缝",
+  "nf": 812,
+  "kind": "CURVE",
+  "visible": 161,
+  "reduced": 70,
+  "match": 68,
+  "retained": 0.43478
+ },
+ {
+  "index": 78,
+  "name": "白衬裙  ·  托底",
+  "nf": 72576,
+  "kind": "MESH",
+  "visible": 32243,
+  "reduced": 33044,
+  "match": 31574,
+  "retained": 1.02484
+ },
+ {
+  "index": 79,
+  "name": "白裙  ·  缎面荷叶褶",
+  "nf": 103840,
+  "kind": "MESH",
+  "visible": 52639,
+  "reduced": 53354,
+  "match": 50794,
+  "retained": 1.01358
+ },
+ {
+  "index": 80,
+  "name": "裙褶  ·  银白滚条",
+  "nf": 12896,
+  "kind": "CURVE",
+  "visible": 12158,
+  "reduced": 7106,
+  "match": 6722,
+  "retained": 0.58447
+ },
+ {
+  "index": 81,
+  "name": "背翼  ·  中缝",
+  "nf": 5928,
+  "kind": "MESH",
+  "visible": 199,
+  "reduced": 182,
+  "match": 177,
+  "retained": 0.91457
+ },
+ {
+  "index": 82,
+  "name": "背翼  ·  黑色软毡  ·  R",
+  "nf": 20656,
+  "kind": "MESH",
+  "visible": 1682,
+  "reduced": 1750,
+  "match": 1665,
+  "retained": 1.04043
+ },
+ {
+  "index": 83,
+  "name": "背翼  ·  同色压线  ·  R",
+  "nf": 1660,
+  "kind": "CURVE",
+  "visible": 2,
+  "reduced": 0,
+  "match": 0,
+  "retained": 0.0
+ },
+ {
+  "index": 84,
+  "name": "背翼  ·  黑色软毡  ·  L",
+  "nf": 20656,
+  "kind": "MESH",
+  "visible": 5649,
+  "reduced": 5702,
+  "match": 5605,
+  "retained": 1.00938
+ },
+ {
+  "index": 85,
+  "name": "背翼  ·  同色压线  ·  L",
+  "nf": 1660,
+  "kind": "CURVE",
+  "visible": 8,
+  "reduced": 8,
+  "match": 5,
+  "retained": 1.0
+ },
+ {
+  "index": 86,
+  "name": "尾巴  ·  黑绒软绳",
+  "nf": 16240,
+  "kind": "MESH",
+  "visible": 10521,
+  "reduced": 10359,
+  "match": 10226,
+  "retained": 0.9846
+ },
+ {
+  "index": 87,
+  "name": "尾巴  ·  心形箭头",
+  "nf": 19040,
+  "kind": "MESH",
+  "visible": 5951,
+  "reduced": 5862,
+  "match": 5820,
+  "retained": 0.98504
+ }
+]
