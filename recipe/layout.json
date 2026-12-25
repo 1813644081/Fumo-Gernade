@@ -1,0 +1,167 @@
+{
+  "archive": "手蕾替换烟花术.zip",
+  "sha256": "b08ad4167c8f9ab58d9c8eb27238abf879be3e39068f76c1b5fc3dbfd0a6e55b",
+  "guid": "6863fbe8-9019-5cd9-8596-eef5deb88efe",
+  "build": "27243501",
+  "version": "1.1.0",
+  "files": {
+    "Addon/9ba626afa44a3aa3.patch_0": {
+      "date": [
+        2026,
+        12,
+        24,
+        16,
+        29,
+        0
+      ],
+      "level": 7
+    },
+    "Addon/9ba626afa44a3aa3.patch_0.gpu_resources": {
+      "date": [
+        2026,
+        12,
+        24,
+        16,
+        29,
+        0
+      ],
+      "level": 7
+    },
+    "Addon/9ba626afa44a3aa3.patch_0.stream": {
+      "date": [
+        2026,
+        12,
+        24,
+        16,
+        29,
+        0
+      ],
+      "level": 7
+    },
+    "icon.png": {
+      "date": [
+        2026,
+        12,
+        24,
+        16,
+        29,
+        0
+      ],
+      "level": 7
+    },
+    "manifest.json": {
+      "date": [
+        2026,
+        12,
+        25,
+        8,
+        36,
+        34
+      ],
+      "level": 7,
+      "central_extra": "0a00200000000000010018001034ddfd0794dd011034ddfd0794dd0151e1d4de0794dd01"
+    },
+    "README.txt": {
+      "date": [
+        2026,
+        12,
+        24,
+        16,
+        29,
+        0
+      ],
+      "level": 7
+    }
+  },
+  "folders": {
+    "Addon": [
+      "172e1e5393dc59ff.a8193123526fad64",
+      "56d464fccff58ec4.a8193123526fad64",
+      "78438a33be484a98.a8193123526fad64",
+      "cc86bf4747269057.a8193123526fad64",
+      "1721eee4581a9c54.ad9c6d9ed1e5e77a",
+      "fc5b6bff0db90aab.ad9c6d9ed1e5e77a",
+      "09c8478ed35e828b.cd4238c6a0c69e32",
+      "4ef92d937027670e.cd4238c6a0c69e32",
+      "53fe8c6592057c14.cd4238c6a0c69e32",
+      "82e508f81742b62a.cd4238c6a0c69e32",
+      "be27940ac4da88ef.cd4238c6a0c69e32",
+      "ed205fe594c9eef1.cd4238c6a0c69e32",
+      "03f31caf3a7d8f4e.e0a48d0be9a7453f",
+      "aca85a3ba2cc91ba.e0a48d0be9a7453f",
+      "bfc3bd2dd8c120b1.e0a48d0be9a7453f",
+      "1683f19aa5b5e9de.eac0b497876adedf",
+      "ed9fd862019a2af8.eac0b497876adedf"
+    ]
+  },
+  "hashes": {
+    "172e1e5393dc59ff.a8193123526fad64": [
+      "7f0f53a37af39f8a6d2f4173bb996b8394e1b87cc313ccf79aed6e3b5229a1c8",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    "56d464fccff58ec4.a8193123526fad64": [
+      "7bbab9200b6fdbb921c48709549c41abb6798f254f3b4e327cf8a5c82574437c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    "78438a33be484a98.a8193123526fad64": [
+      "ef515f35fa3f4837529bee72a6131dc42d6482a62938fae4f6cfcb086c421ab5",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    "cc86bf4747269057.a8193123526fad64": [
+      "7074e1b7edf231ac15d8a601969c718557610e7251d24aa7bc69d00fba620e3c",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    "1721eee4581a9c54.ad9c6d9ed1e5e77a": [
+      "beed3f36143ec53f95a3aee2b198984780f82f2f2b2c75b1a551cee9a65c7a34",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    "fc5b6bff0db90aab.ad9c6d9ed1e5e77a": [
+      "2bbcf23cfe629d0c21ed9bd01372d394d43ceeffc5524d1e8f9ca96c24a1102e",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    "09c8478ed35e828b.cd4238c6a0c69e32": [
+      "1994daa3746fcf32fe302776efd4ca37652c9195586853f69e61d90c97b3533f",
+      "f9c2c6d0a6185cd9745575a6029a3cc135e330f594c028b515f2b41818dfcb80"
+    ],
+    "4ef92d937027670e.cd4238c6a0c69e32": [
+      "f8e7ebe325c14390882eaa327e8f53182480a9a6f72cad7a641bc1b6d52387c2",
+      "a39b346104f7ae6d180bd6dd3340fd97e0d2e92655d64a0b4dc767697cb0bdca"
+    ],
+    "53fe8c6592057c14.cd4238c6a0c69e32": [
+      "7b90592587eefcbab04c570f7bee03b817712f39bfa8e552fd335b77e55a4f3f",
+      "a74cdaa60b4265892d0511f42f0bab7d9da035908e6f47c513f42c9913d6409b"
+    ],
+    "82e508f81742b62a.cd4238c6a0c69e32": [
+      "07dd57029fa2ab006f34fdb77d669998c522a316bfd533185b9d9a88bd588170",
+      "71c02a3f4a0db7db1a2fe17060e90335c4930da94bdfbca12b3710c7e5972967"
+    ],
+    "be27940ac4da88ef.cd4238c6a0c69e32": [
+      "1cad4385b03492c6a686e0b156f9f4dae11956836110e9e51831c4f51b5f1061",
+      "744238eea4fcb4a66ab9d96c09b80e79c2a39c0ff51afef791ac187765c0acef"
+    ],
+    "ed205fe594c9eef1.cd4238c6a0c69e32": [
+      "f5767c2831f98caa402a9fd9c9339d5756b5bbfc88ece6b64c0ede770af24aac",
+      "827de7db6bd2128570e758d8252fdb2a644156abd3037c05cffef9a9f529e496"
+    ],
+    "03f31caf3a7d8f4e.e0a48d0be9a7453f": [
+      "62447d42c1fa2ce0678b724815c44a27dd3f7c29dc5bf926f7c022e338989630",
+      "2e535074eb2f6df4cbcc994f7d929f7d31e1f76ccd3692d7768c2596e802d050"
+    ],
+    "aca85a3ba2cc91ba.e0a48d0be9a7453f": [
+      "af01416b5d3319f3e6efab3434928aab15b0c2e5acb3011c5cb3f694598b0169",
+      "2c955a68b1b0a1716deda469f661387cfc30bc6eb5308e51ce4b5367fd2b62cb"
+    ],
+    "bfc3bd2dd8c120b1.e0a48d0be9a7453f": [
+      "c25505e10d23c9a9a5d69ce95ddc179753664d242009d59cb1985e1a1c697273",
+      "954021d2daab3757630b27a4ef0e545dcc6db88c6e1d8b552c0b85990420d3bb"
+    ],
+    "1683f19aa5b5e9de.eac0b497876adedf": [
+      "847f2453ff3db958e06c966c1405fd78a55c814a6065efe70c46338bb5418cde",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    "ed9fd862019a2af8.eac0b497876adedf": [
+      "d82a7178c4eef970291aba9358c91c738fae6f14731e41e59d47ad3710183385",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ]
+  }
+}

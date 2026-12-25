@@ -1,0 +1,16 @@
+{
+  "Version": 1,
+  "Guid": "6863fbe8-9019-5cd9-8596-eef5deb88efe",
+  "Name": "手蕾替换烟花术",
+  "Description": "威严满满.jpg",
+  "IconPath": "icon.png",
+  "Options": [
+    {
+      "Name": "滚木",
+      "Description": "滚木滚木",
+      "Include": [
+        "Addon"
+      ]
+    }
+  ]
+}
